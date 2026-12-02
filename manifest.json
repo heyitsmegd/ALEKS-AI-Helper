@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "ALEKS ChatGPT Helper",
+  "version": "3.0.0",
+  "description": "Send ALEKS study questions to ChatGPT.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "sidePanel"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "ALEKS ChatGPT Helper"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}
